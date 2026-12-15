@@ -44,8 +44,16 @@ controls motors and actuators
 
 <img width="1600" height="1097" alt="architecture" src="https://github.com/user-attachments/assets/70812030-883a-4789-ab8a-e075a5903c24" />
 
-## Pixhawk-based Flight Controller:
+# Pixhawk-based Flight Controller:
 Pixhawk is a small computer board inside the aircraft, which runs autopilot software like PX4 or 
 ArduPilot.
 
-It houses all the sensors, as well as the microcontroller chip that runs the PX4 software
+It houses all the sensors, as well as the microcontroller chip that runs the PX4 software.
+
+It combines IMU, GPS, barometer and other sensor measurements to estimate the UAV's position, velocity and orientation.
+
+Pixhawk uses MAVLink(Micro Air Vehicle Link) for communication between the UAV and the groundstation.
+It enables the transmission of telemetry data such as GPS position, altitude, battery status, flight mode etc.
+It is also used for sending commands.
+
+
