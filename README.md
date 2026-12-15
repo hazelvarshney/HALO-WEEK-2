@@ -1,3 +1,4 @@
+<img width="1600" height="1097" alt="architecture" src="https://github.com/user-attachments/assets/70812030-883a-4789-ab8a-e075a5903c24" />
 WEEK 2 - DAY 1
 
 # FLIGHT CONTROLLER ARCHITECTURE 
