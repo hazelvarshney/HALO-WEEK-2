@@ -1,4 +1,3 @@
-<img width="1600" height="1097" alt="architecture" src="https://github.com/user-attachments/assets/70812030-883a-4789-ab8a-e075a5903c24" />
 WEEK 2 - DAY 1
 
 # FLIGHT CONTROLLER ARCHITECTURE 
@@ -42,6 +41,8 @@ controls motors and actuators
 2. Servos - Receive singals from the flight controller to move physical surfaces such as ailerons or
           tilt rotors.
 3. BLDC Motors - Generate thrust.
+
+<img width="1600" height="1097" alt="architecture" src="https://github.com/user-attachments/assets/70812030-883a-4789-ab8a-e075a5903c24" />
 
 ## Pixhawk-based Flight Controller:
 Pixhawk is a small computer board inside the aircraft, which runs autopilot software like PX4 or 
