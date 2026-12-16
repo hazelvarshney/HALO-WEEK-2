@@ -1,4 +1,4 @@
-WEEK 2 - DAY 1
+WEEK 2 
 
 # FLIGHT CONTROLLER ARCHITECTURE 
 
@@ -23,11 +23,14 @@ controls motors and actuators
 5. Guided - Not preprogrammed, flight commands are sent in real time by an external controller.
 
 ## Sensor inputs: 
-1. Accelerometer - Measures linear acceleration.
+1. Accelerometer - Measures linear acceleration along all the 3 axes.
+                   Used for movement and orientation.
 2. Gyroscope - Measures the rate of rotation around the three axes.
-3. Barometer - Measures atmospheric pressure in order to estimate altitude.
-4. GPS - Provides latitude and longitude, ground speed and direction.
-5. Magnetometer -  Measures Earth's magnetic field to determine heading.
+               These 3 axes include the roll, pitch and yaw axes.
+4. Barometer - Measures atmospheric pressure in order to estimate altitude.
+               This helps maintain a consistent flight height.
+6. GPS - Provides latitude and longitude, ground speed and direction.
+7. Magnetometer -  Measures Earth's magnetic field to determine heading (basically a compass).
 
 ## Control Processing: 
 1. State Estimation - An extended kalman filter fuses all the data from the sensors to give the drone's  
@@ -55,5 +58,30 @@ It combines IMU, GPS, barometer and other sensor measurements to estimate the UA
 Pixhawk uses MAVLink(Micro Air Vehicle Link) for communication between the UAV and the groundstation.
 It enables the transmission of telemetry data such as GPS position, altitude, battery status, flight mode etc.
 It is also used for sending commands.
+
+## Sensory Fusion :
+Combining measurements from multiple sensors to produce a much better estimate of the aircraft's state.
+
+# Kalman Filter
+It is an algorithm that combines data from multiple sensors and makes the best possible estimate for when your sensors are 
+subject to some kind of noise or disturbance.
+It combines sensor measurements with predictions of how an aircraft is supposed to move.
+
+Let's say our GPS has poor signal, but our barometer works fine, the Kalman filter gives higher importance to the barometer's
+readings.
+Suppose the barometer has some noise, but the filter's predictions are reliable, then more weight is given to the prediction.
+If the prediction is unreliable and the barometer is more accurate, higher importance is given to the barometer readings.
+
+# Complementary Filter
+It combines two sensors - accelerometer and gyroscope.
+The filter combines both readings, giving more importance to the gyroscope for short term changes and accelerometer for long
+term correction.
+
+
+
+
+
+
+
 
 
