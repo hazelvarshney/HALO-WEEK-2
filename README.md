@@ -77,7 +77,7 @@ It combines two sensors - accelerometer and gyroscope.
 The filter combines both readings, giving more importance to the gyroscope for short term changes and accelerometer for long
 term correction.
 
-
+<img width="1280" height="715" alt="ekf" src="https://github.com/user-attachments/assets/8ffc5031-49f3-424b-a139-0c20ab78e37b" />
 
 
 
