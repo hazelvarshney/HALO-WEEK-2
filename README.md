@@ -118,6 +118,16 @@ Commands are sent to the UAV to perform a particular action. These include:
 
 The flight controller sends an ACK back to the groundstation indicating that the operation is finished.
 
+# PID Simulation
+
+On increasing Kp, for larger error, a larger correction is applied, and as the error gets smaller, the correction gets smaller.
+<img width="1920" height="774" alt="Screenshot (413)" src="https://github.com/user-attachments/assets/031020ce-355a-4fab-b311-8a6efe1633f6" />
+
+There is still some constant error, so increasing Ki gradually increases the correction.
+<img width="1920" height="798" alt="Screenshot (415)" src="https://github.com/user-attachments/assets/2869547e-5228-459c-b110-f8883841ef04" />
+
+Increasing Kd will recognize any rapid change and provide some sort of damping to prevent overshooting.
+
 
 
 
