@@ -79,6 +79,45 @@ term correction.
 
 <img width="1280" height="715" alt="ekf" src="https://github.com/user-attachments/assets/8ffc5031-49f3-424b-a139-0c20ab78e37b" />
 
+# PID Control and MAVLink
+
+PID stands for Proportional Integral Derivative. It keeps comparing with desired state values with actual values and calculates the 
+corrections required.
+
+## Proportional gain (Kp) : 
+Current error, a large error produces a larger connection and a small error produces a small error. Too much causes instability.
+
+## Integral gain (Ki) : 
+Accumulates error over time, eliminates persistent errors such as constant headwind. Too much might lead to integral windup.
+
+## Derivative gain (Kd) : 
+It checks over the rate of change of correction. Let's say our drone is about to reach the destination. P and I keep going, but 
+D slows it down so it doesn't overshoot and fly past the target.
+
+## Open loop vs Closed loop
+
+Open-loop generates and output without checking for any errors. It does not check if the desired result was achieved.
+Closed-loop on the other hand generates an output after checking sensor feedback in order to compare the desired output with actual
+output.
+
+# MAVLink
+
+MAVLink stands for Micro Air Vehicle Link. It is used for exchanging messages between the UAV and the Ground Control Station.
+
+# MAVLink messages: 
+1. HEARTBEAT - Checks if the system is active and identifies its state.
+2. ALTITUDE - It reports roll, pitch and yaw angles. Also gives us angulare velocities.
+3. GLOBAL_POSITION_INT - Reports global position and altitude information.
+4. BATTERY_STATUS	Reports battery-related information.
+5. GPS_RAW_INT - Reports raw GPS information.
+
+Commands are sent to the UAV to perform a particular action. These include:
+1. Arming and disarming a drone.
+2. Changing flight modes.
+3. Initiating a return to launch sequence.
+
+The flight controller sends an ACK back to the groundstation indicating that the operation is finished.
+
 
 
 
