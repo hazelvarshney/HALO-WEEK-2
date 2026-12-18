@@ -104,7 +104,7 @@ output.
 
 MAVLink stands for Micro Air Vehicle Link. It is used for exchanging messages between the UAV and the Ground Control Station.
 
-# MAVLink messages: 
+## MAVLink messages: 
 1. HEARTBEAT - Checks if the system is active and identifies its state.
 2. ALTITUDE - It reports roll, pitch and yaw angles. Also gives us angulare velocities.
 3. GLOBAL_POSITION_INT - Reports global position and altitude information.
