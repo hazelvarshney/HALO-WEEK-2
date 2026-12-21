@@ -133,6 +133,8 @@ Increasing Kd will recognize any rapid change and provide some sort of damping t
 ## Custom Waypoint 1 : 
 https://github.com/user-attachments/assets/f3476fd7-6acd-4f8e-8ac9-bfacd3965df0
 
+## Custom Waypoint 2 :
+https://github.com/user-attachments/assets/6b936d29-e8da-4faa-95e4-2a25e13da1bf
 
 
 
