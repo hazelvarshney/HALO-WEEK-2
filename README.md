@@ -136,6 +136,12 @@ https://github.com/user-attachments/assets/f3476fd7-6acd-4f8e-8ac9-bfacd3965df0
 ## Custom Waypoint 2 :
 https://github.com/user-attachments/assets/6b936d29-e8da-4faa-95e4-2a25e13da1bf
 
+While hovering, the VTOL uses its 4 verticals motors to generate lift, similar to a normal quadcopter.
+During Fixed-wing flight, the VTOL goes forward using its propulsion motors, with the wings providing the aerodynamic lift.
+
+A multirotor moves using changes in its propeller thrusts, while VTOL moves further by transitioning into fixed-wing state.
+
+The propellers provide both lift and thrust, while in a VTOL, wings provide lift and forward motors provide the thrust.
 
 
 
