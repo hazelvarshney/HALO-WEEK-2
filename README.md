@@ -149,7 +149,5 @@ The propellers provide both lift and thrust, while in a VTOL, wings provide lift
 
 1. Altitude : It tells us how high our aircraft is flying.
 2. GroundSpeed : How fast our aircraft is moving.
-3. DisttoMAV : How far our aircraft is from our target.
+3. DistToMAV : How far our aircraft is from our target.
 4. Yaw : Horizontal orientation of our aircraft i.e. which way our aircraft is facing.
-
-This is the full readme. correct all the spelling mistakes and also the attitude and altitude part. dont change anything else at all
