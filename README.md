@@ -84,14 +84,13 @@ If the prediction is unreliable and the barometer is more accurate, higher impor
 
 ## Complementary Filter
 
-It combines two sensors - accelerometer and gyroscope.
+On increasing Kp, for a larger error, a larger correction is applied, and as the error gets smaller, the correction gets smaller.
+<img width="1920" height="774" alt="Screenshot (413)" src="https://github.com/user-attachments/assets/031020ce-3552-4fab-b311-8a6efe1633f6" />
 
-The filter combines both readings, giving more importance to the gyroscope for short-term changes and the accelerometer for long-term correction.
+There is still some constant error, so increasing Ki gradually increases the correction.
+<img width="1920" height="798" alt="Screenshot (415)" src="https://github.com/user-attachments/assets/2869547e-5228-459c-b110-f8883841ef04" />
 
-![ekf](https://github.com/user-attachments/assets/8ffc5031-49f3-424b-a139-0c20ab78e37b)
-
----
-
+Increasing Kd will recognize any rapid change and provide some sort of damping to prevent overshooting.
 # PID Control and MAVLink
 
 PID stands for Proportional Integral Derivative. It keeps comparing the desired state values with the actual values and calculates the corrections required.
