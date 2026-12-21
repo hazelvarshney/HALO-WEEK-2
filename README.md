@@ -128,6 +128,14 @@ There is still some constant error, so increasing Ki gradually increases the cor
 
 Increasing Kd will recognize any rapid change and provide some sort of damping to prevent overshooting.
 
+# Waypoint Mission in SITL
+
+## Custom Waypoint 1 : 
+https://github.com/user-attachments/assets/f3476fd7-6acd-4f8e-8ac9-bfacd3965df0
+
+
+
+
 
 
 
