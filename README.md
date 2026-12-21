@@ -146,6 +146,7 @@ The propellers provide both lift and thrust, while in a VTOL, wings provide lift
 ## Flight Log Parameters
 <img width="682" height="394" alt="Screenshot (428)" src="https://github.com/user-attachments/assets/a9cf9613-f708-4752-ab3f-d982fc54c8e3" />
 
+
 1. Altitude : It tells us how high our aircraft is flying.
 2. GroundSpeed : How fast our aircraft is moving.
 3. DisttoMAV : How far our aircraft is from our target.
