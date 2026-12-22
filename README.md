@@ -106,10 +106,11 @@ MAVLink stands for Micro Air Vehicle Link. It is used for exchanging messages be
 
 ## MAVLink messages: 
 1. HEARTBEAT - Checks if the system is active and identifies its state.
-2. ALTITUDE - It reports roll, pitch and yaw angles. Also gives us angulare velocities.
-3. GLOBAL_POSITION_INT - Reports global position and altitude information.
-4. BATTERY_STATUS	Reports battery-related information.
-5. GPS_RAW_INT - Reports raw GPS information.
+2. ATTITUDE - It reports roll, pitch and yaw angles, as well as their angular speeds.
+3. ALTITUDE - How high our aircraft is from the ground level.
+4. GLOBAL_POSITION_INT - Reports global position and altitude information.
+5. BATTERY_STATUS	Reports battery-related information.
+6. GPS_RAW_INT - Reports raw GPS information.
 
 Commands are sent to the UAV to perform a particular action. These include:
 1. Arming and disarming a drone.
